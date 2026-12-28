@@ -1,3 +1,9 @@
+## [Unreleased]
+* Migrate the plugin and example app to AGP's built-in Kotlin support.
+* Upgrade AGP to 9.3.1 and Gradle to 9.5.0.
+* Set the minimum Flutter and Dart versions required by the migration.
+* Update the example app's Material UI imports, dependencies, and analyzer exclusions.
+
 ## [0.3.2] - 2026/05/05
 * Migrate Android build to declarative plugins DSL (AGP 8.12, Kotlin 2.1.21, Gradle 8.13).
 * Bump minimum Dart SDK to >=3.0.0, Flutter to >=3.10.0.
