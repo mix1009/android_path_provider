@@ -1,4 +1,4 @@
-## [Unreleased]
+## [0.4.0] - 2026/12/28
 * Migrate the plugin and example app to AGP's built-in Kotlin support.
 * Upgrade AGP to 9.3.1 and Gradle to 9.5.0.
 * Set the minimum Flutter and Dart versions required by the migration.

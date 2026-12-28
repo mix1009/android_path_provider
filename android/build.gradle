@@ -1,5 +1,3 @@
-// The library plugin build.gradle uses the legacy apply-style (not declarative plugins block)
-// because it is consumed by the Flutter plugin loader, which controls plugin application.
 plugins {
     id 'com.android.library'
 }
